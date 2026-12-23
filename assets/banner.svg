@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="SPTrack — Cadê o ônibus? Veja em tempo real.">
+  <defs>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD100"/>
+      <stop offset="0.55" stop-color="#FF9F1C"/>
+      <stop offset="1" stop-color="#FF7A00"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.18" r="0.75">
+      <stop offset="0" stop-color="#FF9F1C" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FF9F1C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="#101014"/>
+  <rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#glow)"/>
+
+  <!-- rota decorativa -->
+  <path d="M-20 356 C 220 300, 360 392, 560 336 S 940 238, 1230 300" fill="none" stroke="url(#amber)" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 16" opacity="0.85"/>
+  <circle cx="560" cy="336" r="10" fill="#101014" stroke="#FF9F1C" stroke-width="5"/>
+  <circle cx="940" cy="268" r="10" fill="#101014" stroke="#FFD100" stroke-width="5"/>
+
+  <!-- ícone do aplicativo -->
+  <g transform="translate(84 84)">
+    <rect width="132" height="132" rx="30" fill="#292929"/>
+    <rect x="26" y="30" width="80" height="58" rx="14" fill="url(#amber)"/>
+    <rect x="36" y="42" width="60" height="24" rx="6" fill="#101014" opacity="0.88"/>
+    <circle cx="44" cy="98" r="10" fill="#FFFFFF"/>
+    <circle cx="88" cy="98" r="10" fill="#FFFFFF"/>
+    <circle cx="44" cy="98" r="4.5" fill="#101014"/>
+    <circle cx="88" cy="98" r="4.5" fill="#101014"/>
+  </g>
+
+  <text x="248" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#FFFFFF">SP<tspan fill="url(#amber)">Track</tspan></text>
+  <text x="252" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#E8E8EC">Cadê o ônibus? Veja em tempo real.</text>
+  <text x="252" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#A7A7B3">Ônibus da capital e intermunicipal, metrô e trem, modo viagem porta a porta.</text>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">
+    <rect x="252" y="292" width="196" height="42" rx="21" fill="url(#amber)"/>
+    <text x="350" y="320" text-anchor="middle" fill="#101014">Grátis, sem anúncios</text>
+    <rect x="464" y="292" width="150" height="42" rx="21" fill="none" stroke="#FF9F1C" stroke-width="2"/>
+    <text x="539" y="320" text-anchor="middle" fill="#FFB84D">sptrack.com.br</text>
+    <rect x="630" y="292" width="132" height="42" rx="21" fill="none" stroke="#3A3A44" stroke-width="2"/>
+    <text x="696" y="320" text-anchor="middle" fill="#C9C9D2">Android</text>
+  </g>
+</svg>
